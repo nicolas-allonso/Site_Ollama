@@ -1,0 +1,63 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.ollama_div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 95vh;
+  gap: 20px;
+}
+
+.ollama_form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  width: 400px;
+  height: 300px;
+  border: solid;
+  border-color: black;
+  border-radius: 12px;
+  border-width: 1px;
+}
+
+.ollama_input {
+  width: 90%;
+  height: 50px;
+  padding: 10px;
+  border: solid;
+  border-width: 1px;
+  border-color: black;
+  border-radius: 12px;
+}
+
+.ollama_button {
+  width: 30%;
+  height: 25px;
+  background-color: black;
+  color: white;
+  border: solid;
+  border-color: transparent;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.ollama_button:hover {
+  transform: scale(1.08);
+}
+
+.ollama_field {
+  width: 80%;
+}
+
+.ollama_response {
+  text-align: center;
+  font-size: 12px;
+}
+
